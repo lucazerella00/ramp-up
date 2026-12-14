@@ -4,4 +4,3 @@ def saluta(nome="World"):
 
 if __name__ == "__main__":
     print(saluta())
-ciao
